@@ -1,0 +1,13 @@
+# 맥(Mac) 시스템 파일 무시
+.DS_Store
+
+# 프론트엔드 (Node.js) 무시 파일
+node_modules/
+dist/
+.env
+
+# 백엔드 (Python) 무시 파일
+venv/
+__pycache__/
+*.pyc
+.env
